@@ -3,14 +3,14 @@
 ╔═══════════════════════════════════════════════════════════════╗
 ║  CALCULADORA DE METAS — Versão Streamlit                      ║
 ║  Convertida a partir da versão desktop (PySide6), preservando ║
-║  a lógica de negócio original (OOP) e o tema visual            ║
-║  inspirado em Regular Show.                                    ║
-║                                                                  ║
-║  Dependências:                                                 ║
-║    pip install streamlit pandas openpyxl plotly                ║
-║                                                                  ║
-║  Execute:                                                       ║
-║    streamlit run streamlit_app.py                              ║
+║  a lógica de negócio original (OOP) e o tema visual           ║
+║  inspirado em Regular Show.                                   ║
+║                                                               ║
+║  Dependências:                                                ║
+║    pip install streamlit pandas                               ║
+║                                                               ║
+║  Execute:                                                     ║
+║    streamlit run streamlit_app.py                             ║
 ╚═══════════════════════════════════════════════════════════════╝
 """
 
